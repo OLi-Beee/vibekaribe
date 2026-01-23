@@ -1,8 +1,7 @@
 import Navbar from "@/components/tix/navbar"
-import EventHeader from "@/components/tix/EventHeaderHero.tsx"
-import MusicDiscoverySection from "@/components/tix/music-discovery-section"
-import PopularEventsGrid from "@/components/tix/popular-events-grid"
-import { TixFooter } from "@/components/tix/tix-footer"
+// import EventHeaderHero from "@/components/events/EventHeaderHero"
+import MusicDiscoverySection from "@/components/music/MusicDiscoverySection"
+import { PopularEventsGrid } from "@/components/events/PopularEventsGrid"
 
 export default function EventsPage() {
   return (
@@ -10,8 +9,7 @@ export default function EventsPage() {
       <Navbar />
       <MusicDiscoverySection />
       <PopularEventsGrid />
-      {/* <EventHeader /> */}
-      <TixFooter />
+      {/* <EventHeaderHero /> */}
     </main>
   )
 }

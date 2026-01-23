@@ -1,6 +1,5 @@
-import { TixNavbar } from "@/components/tix/tix-navbar"
-import { CreateEventWizard } from "@/components/tix/CreateEventWizard"
-import { TixFooter } from "@/components/tix/tix-footer"
+import { TixNavbar } from "@/components/layout/navbar/TixNavbar"
+import { CreateEventWizard } from "@/components/events/CreateEventWizard"
 
 export default function CreateEventsPage() {
   return (
@@ -9,7 +8,6 @@ export default function CreateEventsPage() {
       <div className="pt-20">
         <CreateEventWizard />
       </div>
-      <TixFooter />
     </main>
   )
 }
